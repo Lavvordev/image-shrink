@@ -1,9 +1,12 @@
 {
   "name": "@lavvordev/image-shrink",
-  "version": "1.0.0",
-  "description": "Zero-config, in-memory image optimizer for Node.js - 70-90% size reduction, WebP, metadata stripping, auto-scaling.",
+  "version": "1.1.1",
+  "description": "High-performance Node.js image optimizer: WebP, AVIF, responsive multiples, CLI. 70-90% smaller.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "bin": {
+    "image-shrink": "./dist/cli.js"
+  },
   "exports": {
     ".": {
       "import": "./dist/index.js",
@@ -20,32 +23,43 @@
     "build": "tsc -p tsconfig.build.json",
     "test": "jest",
     "test:coverage": "jest --coverage",
+    "test:integration": "jest --testPathPattern=cli.integration.test.ts --runInBand",
+    "test:all": "jest --testPathIgnorePatterns='' --runInBand",
     "lint": "eslint src --ext .ts",
-    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
+    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\" \"examples/**/*.js\"",
     "benchmark": "node benchmark/run.js",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "npm run build",
+    "example:responsive": "node examples/responsive-example.js",
+    "example:cli": "bash examples/cli-usage.sh",
+    "dev": "ts-node src/cli.ts"
   },
   "keywords": [
     "image-optimizer",
+    "image-compressor",
     "webp-converter",
+    "avif-converter",
+    "responsive-images",
+    "cli-image-optimizer",
+    "sharp-wrapper",
     "compress-image",
     "image-shrink",
     "sharp-webp",
     "typescript-image",
     "multer-compress",
     "backend-assets",
+    "node-image-processing",
     "lavvordev"
   ],
   "author": "lavvordev",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/lavvordev/image-shrink.git"
+    "url": "git+https://github.com/Lavvordev/image-shrink.git"
   },
   "bugs": {
-    "url": "https://github.com/lavvordev/image-shrink/issues"
+    "url": "https://github.com/Lavvordev/image-shrink/issues"
   },
-  "homepage": "https://github.com/lavvordev/image-shrink#readme",
+  "homepage": "https://github.com/Lavvordev/image-shrink#readme",
   "engines": {
     "node": ">=18"
   },
