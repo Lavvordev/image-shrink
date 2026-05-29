@@ -1,9 +1,12 @@
+# Source files (not needed in published package)
 src/
 test/
 coverage/
 .github/
 .vscode/
 .idea/
+
+# Config files
 tsconfig.json
 tsconfig.build.json
 jest.config.js
@@ -12,9 +15,18 @@ jest.config.js
 CONTRIBUTING.md
 CHANGELOG.md
 SECURITY.md
+
+# Benchmark and examples (keep examples? Optional)
 benchmark/
-examples/
+# examples/  # Commented: examples are useful for users
+
+# Scripts and local files
 *.log
 *.tmp
 .env
 .DS_Store
+test-image.jpg
+output-*.webp
+
+# Test fixtures
+test/fixtures/

@@ -7,5 +7,12 @@
     "outDir": "./dist"
   },
   "include": ["src/**/*"],
-  "exclude": ["test", "**/*.test.ts", "benchmark", "examples"]
+  "exclude": [
+    "test",
+    "**/*.test.ts",
+    "**/*.integration.test.ts",
+    "benchmark",
+    "examples",
+    "src/cli.ts"
+  ]
 }

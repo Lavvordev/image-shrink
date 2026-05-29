@@ -1,23 +1,52 @@
+# Dependencies
 node_modules/
+
+# Build output
 dist/
 *.tsbuildinfo
+
+# Test coverage
 coverage/
 .nyc_output/
+
+# Test fixtures (generated)
+test/fixtures/*.jpg
+test/fixtures/*.png
+test/fixtures/*.webp
+test/fixtures/*.avif
+test/fixtures/generated/
+
+# Logs
 logs/
 *.log
 npm-debug.log*
+
+# Environment
 .env
 .env.local
 .env.*.local
+
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
 .DS_Store
+
+# Temporary files
 *.tmp
 *.temp
-test/fixtures/generated/
-test/fixtures/*.jpg
-test/fixtures/*.png
+test-output.webp
+test-image.jpg
+output-*.webp
+
+# Package manager locks (keep if you want; optional)
 package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini

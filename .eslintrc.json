@@ -18,11 +18,20 @@
     "@typescript-eslint/no-unused-vars": ["error", { "argsIgnorePattern": "^_" }],
     "@typescript-eslint/no-floating-promises": "error",
     "@typescript-eslint/no-misused-promises": "error",
-    "no-console": ["warn", { "allow": ["warn", "error"] }]
+    "@typescript-eslint/no-unsafe-argument": "warn",
+    "@typescript-eslint/no-unsafe-assignment": "warn",
+    "no-console": ["warn", { "allow": ["warn", "error", "info", "log"] }]
   },
   "env": {
     "node": true,
     "jest": true
   },
-  "ignorePatterns": ["dist", "node_modules", "coverage"]
+  "ignorePatterns": [
+    "dist",
+    "node_modules",
+    "coverage",
+    "examples/*.js",
+    "benchmark/*.js",
+    "test/fixtures"
+  ]
 }

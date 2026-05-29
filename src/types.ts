@@ -1,6 +1,5 @@
 /**
- * Output formats supported by the shrinker.
- * AVIF is great but some old CDNs choke on it. WebP is the safe default.
+ * Shared types for @lavvordev/image-shrink
  */
 export type OutputFormat = 'webp' | 'jpeg' | 'png' | 'avif';
 
@@ -30,4 +29,21 @@ export interface ShrinkResult {
   outputFormat: OutputFormat | 'original';
   /** Percentage saved – e.g., 85.2 means 85.2% smaller. */
   savedPercent: number;
+}
+
+// New types for v1.1.0 responsive feature
+export interface ResponsiveSizesOptions extends ImageShrinkOptions {
+  /** Array of widths to generate (e.g., [400, 800, 1200]) */
+  widths: number[];
+  /** Optional prefix for output identification – not used in output, just metadata */
+  _suffix?: string;
+}
+
+export interface ResponsiveResult {
+  /** Width of this generated image in pixels */
+  width: number;
+  /** Optimized image buffer for this size */
+  buffer: Buffer;
+  /** Size in bytes of this output */
+  size: number;
 }

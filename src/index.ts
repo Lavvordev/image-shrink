@@ -76,3 +76,7 @@ export async function shrinkImage(
 
 // Re-export types so consumers don't have to import from a separate file.
 export type { ImageShrinkOptions, ShrinkResult, OutputFormat } from './types';
+
+// New exports for v1.1.0
+export { generateResponsiveSizes } from './responsive';
+export type { ResponsiveSizesOptions, ResponsiveResult } from './types';
